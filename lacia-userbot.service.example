@@ -1,0 +1,21 @@
+[Unit]
+Description=Lacia Telegram Userbot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/userbot
+ExecStart=/root/userbot/venv/bin/python /root/userbot/main.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+Environment=LANG=C.UTF-8
+Environment=PYTHONIOENCODING=utf-8
+# Запускать от root: очередь и сессия должны быть недоступны другим пользователям.
+User=root
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

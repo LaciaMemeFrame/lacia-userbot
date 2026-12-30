@@ -1,0 +1,20 @@
+# Секреты и локальное состояние
+config.py
+*.session
+*.session-journal
+.login_state.json
+.login_code
+.login_pwd
+queue/
+ai-bridge/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Прочее
+*.log
+.DS_Store
